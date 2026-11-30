@@ -10,10 +10,11 @@ const routes = [
   { path: '/', name: 'home', component: HomeView },
   { path: '/faq', name: 'faq', component: () => import(/* webpackChunkName: "faq" */ '../views/AboutView.vue') },
   { path: '/about', redirect: '/faq' },
-  { path: '/memories', redirect: '/yr2023' },
+  { path: '/memories', redirect: '/yr2024' },
   { path: '/yr2020', name: 'yr2020', component: year(20) },
   { path: '/yr2022', name: 'yr2022', component: year(22) },
   { path: '/yr2023', name: 'yr2023', component: year(23) },
+  { path: '/yr2024', name: 'yr2024', component: year(24) },
   { path: '*', redirect: '/' }
 ]
 
