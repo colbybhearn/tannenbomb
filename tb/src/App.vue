@@ -22,7 +22,7 @@
         <nav id="site-nav" :class="{ open: menuOpen }" @click="menuOpen = false">
           <router-link to="/#details">Details</router-link>
           <router-link to="/#give">Give</router-link>
-          <router-link to="/yr2023" :class="{ 'is-active': isMemories }">Memories</router-link>
+          <router-link to="/yr2024" :class="{ 'is-active': isMemories }">Memories</router-link>
           <router-link to="/faq">FAQ</router-link>
           <router-link to="/#rsvp" class="btn btn-sm btn-fire">RSVP</router-link>
         </nav>

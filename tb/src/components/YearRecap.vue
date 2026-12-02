@@ -57,7 +57,7 @@ export default {
     photos: { type: Array, default: () => [] },
     videos: { type: Array, default: () => [] }
   },
-  data: () => ({ years: [2023, 2022, 2020] })
+  data: () => ({ years: [2024, 2023, 2022, 2020] })
 }
 </script>
 
