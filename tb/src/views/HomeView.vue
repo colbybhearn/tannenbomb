@@ -52,9 +52,8 @@
         <span class="eyebrow">The plan</span>
         <h2>One night. One tree. <span class="fire-text">All the sparks.</span></h2>
         <p class="lead">
-          Hosted by {{ event.hosts }}. Grab tacos from
-          <a :href="event.food.url" target="_blank" rel="noopener">{{ event.food.name }}</a>,
-          warm up at the cocoa bar, and watch a Christmas tree go out in a blaze of glory.
+          Hosted by {{ event.hosts }}. Hit the food truck,
+          warm up at the cocoa bar, see and make some friends, enjoy fireworks, and watch a Christmas tree go out in a blaze of glory.
         </p>
 
         <ol class="timeline">

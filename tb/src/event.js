@@ -22,11 +22,6 @@ export default {
     { time: '7:00', title: 'Fireworks & tree burning', detail: 'The main event: a tree on fire, on a raft, in a pond, plus a fireworks show!' },
   ],
 
-  food: {
-    name: 'Sauce Belly',
-    url: 'https://www.facebook.com/p/Sauce-Belly-100086469321950/',
-  },
-
   location: {
     name: 'Lost Creek',
     city: 'Whitehouse, TX 75791',
