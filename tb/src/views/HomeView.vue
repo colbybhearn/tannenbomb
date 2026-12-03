@@ -106,7 +106,7 @@
                 <a :href="event.axia.site" target="_blank" rel="noopener">AXIA Pregnancy Center</a></strong>,
               which provides free, confidential care and treats every patient with value, worth, and dignity.
             </p>
-            <p class="raised">Last time we raised <strong>$1,132.93</strong>. Let's beat it!</p>
+            <p class="raised">Last time we raised <strong>$1,879.00</strong>. Let's beat it!</p>
           </div>
 
           <div class="give-actions">
