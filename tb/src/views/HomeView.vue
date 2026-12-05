@@ -169,6 +169,24 @@
         </div>
       </div>
     </section>
+
+    <!-- VENDORS -->
+    <section id="vendors" class="section section-alt">
+      <div class="container">
+        <span class="eyebrow">Our partners</span>
+        <h2>Proud to work with <span class="fire-text">local, like-minded vendors</span></h2>
+        <p class="lead">
+          TannenBomb wouldn't happen without these folks. Please give them some love.
+        </p>
+        <div class="vendor-grid">
+          <a v-for="v in event.vendors" :key="v.name" :href="v.url" target="_blank" rel="noopener" class="vendor card">
+            <span class="vendor-logo"><img :src="v.image" :alt="v.name + ' logo'" loading="lazy"></span>
+            <h3>{{ v.name }}</h3>
+            <p>{{ v.role }}</p>
+          </a>
+        </div>
+      </div>
+    </section>
   </div>
 </template>
 
@@ -583,4 +601,18 @@ export default {
 }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; filter: saturate(0.9) contrast(1.05); }
 @media (max-width: 760px) { .loc-grid { grid-template-columns: 1fr; } }
+
+/* Vendors */
+.vendor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+.vendor { display: block; padding: 22px; box-shadow: none; text-align: center; color: inherit; transition: transform 0.2s, border-color 0.2s; }
+.vendor:hover { transform: translateY(-4px); border-color: rgba(247, 201, 85, 0.4); color: inherit; }
+.vendor-logo { display: flex; align-items: center; justify-content: center; height: 120px; margin-bottom: 14px; }
+.vendor-logo img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: var(--radius-sm); }
+.vendor h3 { margin-bottom: 4px; font-size: 1.1rem; }
+.vendor p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 </style>

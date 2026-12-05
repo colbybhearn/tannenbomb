@@ -22,6 +22,12 @@ export default {
     { time: '7:00', title: 'Fireworks & tree burning', detail: 'The main event: a Christmas tree bonfire, on a raft, in a pond, plus a fireworks show!' },
   ],
 
+  vendors: [
+    { name: 'Sauce Belly', role: 'Food truck', image: require('@/assets/sauce-belly.png'), url: 'https://www.facebook.com/p/Sauce-Belly-100086469321950/' },
+    { name: 'Elite Restroom Trailers', role: 'Restroom trailers', image: require('@/assets/elite.png'), url: 'https://www.eliterestroomtrailers.com/' },
+    { name: 'MPA Fireworks, LLC', role: 'Fireworks', image: require('@/assets/mpa.png'), url: 'https://www.mpafw.com/' },
+  ],
+
   location: {
     name: 'Lost Creek',
     city: 'Whitehouse, TX 75791',
