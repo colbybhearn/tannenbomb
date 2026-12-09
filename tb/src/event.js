@@ -17,7 +17,7 @@ export default {
   hosts: 'Colby & Chelsey Hearn and the Lost Creek neighborhood',
 
   schedule: [
-    { time: '5:00', title: 'Gates open', detail: 'Enjoy a food truck, hot cocoa bar, and Christmas music.' },
+    { time: '5:00', title: 'Gates open', detail: 'Enjoy a food truck, free hot cocoa bar, and Christmas music.' },
     { time: '6:55', title: 'Pre-tree mortar shells', detail: 'Find your spot and cover delicate ears.' },
     { time: '7:00', title: 'Fireworks & tree burning', detail: 'The main event: a Christmas tree bonfire, on a raft, in a pond, plus a fireworks show!' },
   ],
