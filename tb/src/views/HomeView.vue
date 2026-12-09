@@ -52,8 +52,7 @@
         <span class="eyebrow">The plan</span>
         <h2>One night. One tree. <span class="fire-text">All the sparks.</span></h2>
         <p class="lead">
-          Hosted by {{ event.hosts }}. Hit the food truck,
-          warm up at the cocoa bar, see and make some friends, enjoy fireworks, and watch a Christmas tree go out in a blaze of glory.
+          Hosted by {{ event.hosts }}. Order Sauce Belly tacos, warm up at the hot cocoa bar, make some friends, enjoy fireworks, and watch a Christmas tree go out in a blaze of glory.
         </p>
 
         <ol class="timeline">
@@ -79,7 +78,8 @@
             restrooms, and giveaways for the kids.
           </p>
           <ul class="why">
-            <li><span aria-hidden="true">🌮</span> Enough food and cocoa for everyone</li>
+            <li><span aria-hidden="true">🌮</span> Suace Belly can prep enough food <i>(sorry, not free!)</i></li>
+            <li><span aria-hidden="true">☕</span> Enough free hot cocoa for everyone</li>
             <li><span aria-hidden="true">🪑</span> Seating and restrooms sized right</li>
             <li><span aria-hidden="true">🚗</span> Parking that keeps neighbors happy</li>
             <li><span aria-hidden="true">🎁</span> Giveaways for kiddos</li>
