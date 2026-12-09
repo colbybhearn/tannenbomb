@@ -78,7 +78,7 @@
             restrooms, and giveaways for the kids.
           </p>
           <ul class="why">
-            <li><span aria-hidden="true">🌮</span> Suace Belly can prep enough food <i>(sorry, not free!)</i></li>
+            <li><span aria-hidden="true">🌮</span> Suace Belly can prep enough food <i style="font-size: 14px;">(sorry, not free!)</i></li>
             <li><span aria-hidden="true">☕</span> Enough free hot cocoa for everyone</li>
             <li><span aria-hidden="true">🪑</span> Seating and restrooms sized right</li>
             <li><span aria-hidden="true">🚗</span> Parking that keeps neighbors happy</li>
