@@ -22,7 +22,7 @@
 
         <p class="hero-tag">{{ event.tagline }}</p>
         <p class="hero-sub">
-          A New Year's Eve fireworks show and Christmas tree burning,
+          A family friendly New Year's Eve fireworks show and Christmas tree burning,
           benefiting <a :href="event.axia.site" target="_blank" rel="noopener">AXIA Pregnancy Center</a>.
         </p>
 
