@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remnant: Ten Minutes to Doomsday</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="stats">
+      <div class="stat"><span class="k">Era</span><span id="era">Dawn</span></div>
+      <div class="stat"><span class="k">People</span><span id="pop">800</span></div>
+      <div class="stat"><span class="k">Research/s</span><span id="rate">0</span></div>
+    </div>
+    <div class="clockWrap">
+      <div class="clockLabel">DOOMSDAY IN</div>
+      <div id="clock">10:00</div>
+      <div id="suspects"></div>
+    </div>
+    <div class="meters">
+      <div class="meter" id="m-stab"><span class="k">Stability</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+      <div class="meter" id="m-faith"><span class="k">Faith</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+      <div class="meter" id="m-fear"><span class="k">Fear</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+      <div class="meter" id="m-loyal"><span class="k">Army loyalty</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+      <div id="obed"></div>
+    </div>
+  </header>
+
+  <div id="sceneWrap">
+    <canvas id="scene"></canvas>
+    <div id="toasts"></div>
+    <button id="pauseBtn">⏸ Pause</button>
+  </div>
+
+  <main>
+    <section id="treePanel">
+      <div class="panelHead">Technology &amp; Discovery <span class="dim">— click to research or queue · click a locked one to queue its whole path · hover for details</span></div>
+      <div id="tree"></div>
+    </section>
+    <aside id="side">
+      <div class="box">
+        <div class="boxHead">Current Effort <button id="rush" title="Push the people hard: +80% research speed, but accidents, explosions, and unrest become far more likely.">⚡ Rush</button></div>
+        <div id="current" title="Click to move this project to the back of the queue"></div>
+        <div id="basket" class="warn"></div>
+        <div class="sub">Queue</div>
+        <div id="queue"></div>
+      </div>
+      <div class="box" id="decisionsWrap" style="display:none">
+        <div class="boxHead">Council Decisions</div>
+        <div id="decisions"></div>
+      </div>
+      <div class="box">
+        <div class="boxHead">Edicts</div>
+        <div id="edicts"></div>
+      </div>
+      <div class="box">
+        <div class="boxHead">Archive of Mysteries</div>
+        <div id="archive"></div>
+      </div>
+      <div class="box grow">
+        <div class="boxHead">Chronicle</div>
+        <div id="log"></div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<div id="tooltip"></div>
+
+<div id="modal" class="overlay hidden"><div class="card" id="modalBody"></div></div>
+<div id="pausedOverlay" class="overlay hidden"><div class="card center"><h2>Paused</h2><p class="dim">Press Space or Resume to continue.</p></div></div>
+<div id="results" class="overlay hidden"><div class="card center" id="resultsBody"></div></div>
+
+<div id="intro" class="overlay">
+  <div class="card intro">
+    <h1>REMNANT</h1>
+    <div class="subtitle">Ten minutes to doomsday. Every time.</div>
+    <p>You govern a young people who live in tents, tend fires, and hunt wild game. In <b>ten minutes</b>, the world will end.
+       You don't know how. It may be a <b>🦠 plague</b>, a <b>🌋 cataclysm</b>, a <b>☄️ impact</b> from the sky, or an <b>👽 invasion</b>.</p>
+    <p>Your goal: when the clock hits zero, <b>at least 10% of your people must survive.</b></p>
+    <ul>
+      <li><b>Choose what the people work on.</b> Over 100 discoveries across Civilization, Science &amp; Space, Faith, Fortify, Medicine, and Military. Each protects against different dooms.</li>
+      <li><b>Pick a path.</b> Build an Ark for the stars. Keep the people faithful and ask God to spare a remnant. Dig in and seal the cities. Cure the plague before it comes. Or arm the heavens.</li>
+      <li><b>Hunt for clues.</b> Some discoveries reveal a mystery. Decode it yourself (research slows while you think) or assign scholars (costs research). The truth narrows down what is coming.</li>
+      <li><b>Expect setbacks.</b> Rockets explode, radicals bomb your works, people rebel against priests, generals stage coups, and God remembers broken promises. Rushing and putting all your eggs in one basket makes it worse.</li>
+      <li><b>Govern.</b> Answer council decisions before they time out, and issue edicts to keep stability, faith, and fear in check.</li>
+    </ul>
+    <button id="start" class="primary big">Begin. The clock is already ticking.</button>
+    <div class="dim small">Space pauses. Each game picks a new, random doom.</div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="game.js"></script>
+<script src="render.js"></script>
+</body>
+</html>
